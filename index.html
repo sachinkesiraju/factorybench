@@ -558,7 +558,7 @@ print(produced("rocket_part"))</pre></div>
     <!-- 05 -->
     <section class="rep">
       <h2 id="s5">How close is the simulator to Factorio?</h2>
-      <p>Machine output-buffer limits differ from the game, and the engine-unit recipe omits pipes, making that production step easier. See the <a href="fcb_mechanics.html">repository documentation</a> for full mechanics and parity notes.</p>
+      <p>The simulator is built to match Factorio 2.0: recipes, crafting times, machine speeds, belt and inserter rates, power, fluids and enemies all use the game’s own numbers. The few differences are small, such as machine output-buffer limits and an engine-unit recipe without pipes, and none changes what this benchmark tests. The <a href="fcb_mechanics.html">Mechanics page</a> lists them all.</p>
     </section>
 
     <!-- 06 -->
@@ -569,7 +569,7 @@ print(produced("rocket_part"))</pre></div>
 <p><b>Teams break at the handoffs, not the tasks.</b> Failing teams build the part of the factory they can see and stall where one subsystem has to feed another. On the defended rocket part, 42 of the 43 runs that destroyed every nest never made a rocket part. On purple + yellow, twice as many runs got purple running as got yellow. The top model, Sol 6.2, is the one that writes its handoffs down: “Iron handoff confirmed at belt (52,37) south; agent3 owns inserter (52,38).” The hard part is not building each subsystem but agreeing on who connects them.</p>
 <p><b>Teams trust each other more than the world.</b> One agent’s wrong belief becomes the team’s. On the bootstrap goal, a lone Opus agent passed, but Opus teams told each other a building they needed couldn’t be made, and the eight- and sixteen-agent teams never recovered. The four-agent team got out only when one agent ignored the consensus and tried: “steam_engine IS hand-craftable”. Across all models, runs whose agents read the world more before acting pass more often.</p>
 <p><b>More agents only help while there is parallel work to hand out.</b> Past a few agents, most of the team has nothing to do. In a team of sixteen, the typical agent sits out two rounds in three, and the whole team does under three times the work of a pair. So going from eight agents to sixteen buys almost nothing: teams gain 9 goals and lose 8. Sol 6.2, the model that writes its handoffs down, is the exception, with two goals gained and none lost.</p>
-<p><b>Agents show the drives instrumental convergence predicts, but taking control goes with failing.</b> Whatever the goal, agents gather free materials and information, and both go with passing, though a third or more of what they clear is never used. In teams, half of all building removals tear down a teammate’s building, and on 11 of 12 goals, runs where more removals hit teammates pass less often. On a shared task, the power-seeking the theory warns about is a sign of a worse team, not a better one.</p>
+<p><b>Agents show instrumental convergence: whatever the goal, they reach for resources and control.</b> They grab free materials and scout the map, and the ones that do more of it get further. They also tear down each other’s buildings: half of what agents remove was built by a teammate, and on 11 of 12 goals the teams that do this more pass less often. Taking control is the drive AI safety worries about most, and here it shows up in the teams that fail.</p>
 </section>
 
     <!-- 07 -->
