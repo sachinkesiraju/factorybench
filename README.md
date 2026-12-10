@@ -1,4 +1,4 @@
-# Factory Coordination Bench
+# Factorio Coordination Bench
 
 Built pages for https://sachinkesiraju.com/factorybench.
 
