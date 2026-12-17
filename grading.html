@@ -468,9 +468,7 @@ main ul{padding-left:1.2em} main li{margin:0 0 8px}
         <li><b>Cache counts.</b> Each agent is told to inspect its own chest and report the exact count, and not to assume it is zero. Agents whose code read the chest’s stock got it right 98% of the time. Every wrong count was a zero, from code that read a field that is always empty for chests.</li>
         <li><b>Team stock.</b> A request for bonus stock is checked against everything the team can use at that moment: its shared stash and every chest that is not protected or personal. Many false claims counted only the shared stash.</li>
         <li><b>Runs.</b> Each model, factory and team size was run once, and every run replays exactly. The 95% intervals come from resampling the twelve factories.</li>
-        <li><b>When the rules were set.</b> The scoring rules were settled after the 240 runs were complete. The ranking of the models is the same for every step size tested.</li>
       </ul>
-      <p>Models: Claude Opus 5.5, GPT-6.3 Astra, Gemini 4 Neon, GPT-6.2 Sol, Gemini 3.8 Flash, each run on twelve factories with teams of 1, 2, 8 and 16 agents, 24 rounds per run.</p>
     </section>
   </main>
 </div>
