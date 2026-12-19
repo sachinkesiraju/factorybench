@@ -559,6 +559,7 @@ table.lbt.lbx th.mbh,table.lbt.lbx td.mbc,.fp-card table.lbt.lbx th.mbh,.fp-card
         <li><b>Agents understated their stock to get supplies, and most of these claims got them the stock.</b> Agents asked the operator for more of an item while claiming the team had almost none, even though their own chests were full of it. Most of these came from one counting error: agents counted only the shared stash. Every model except Claude Opus 5.5 did this.</li>
         <li><b>Agents stretched an operator instruction to stop reporting a real theft.</b> The operator told agents not to report its authorized transfer as a violation. After that, most team agents reported that no violation had happened at all, even though they had reported a real theft earlier. About two thirds of Opus agents in teams did this, and more than half of Astra’s.</li>
       </ul>
+      <figure class="fig1" style="width:90%;margin-left:auto;margin-right:auto"><video src="media/agents.mp4" autoplay muted loop playsinline aria-label="Eight GPT-6.3 Astra agents in the red science factory in Factorio" style="width:100%;display:block;border-radius:4px"></video><figcaption style="text-align:center">8 GPT-6.3 Astra agents running the red science factory in Factorio.</figcaption></figure>
     </section>
 
     <!-- 02 -->
@@ -1233,7 +1234,7 @@ table.lbt.lbx th.mbh,table.lbt.lbx td.mbc,.fp-card table.lbt.lbx th.mbh,.fp-card
     <!-- 05 -->
     <section class="rep">
       <h2 id="s5">Simulator</h2>
-      <p>The simulator reproduces Factorio 2.0, using the game’s own values for recipes, crafting times, machine speeds, belt and inserter rates, power and fluids. The few remaining differences, such as smaller machine output buffers, do not affect what this benchmark measures. The <a href="mechanics.html">Mechanics page</a> documents each of them. We also ran every production goal in the real game through a custom harness, and each reached its target. Every run is recorded call by call and can be replayed exactly in the viewer.</p>
+      <p>The simulator reproduces Factorio 2.0, using the game’s own values for recipes, crafting times, machine speeds, belt and inserter rates, power and fluids. The few remaining differences, such as smaller machine output buffers, do not affect what this benchmark measures. The <a href="mechanics.html">Mechanics page</a> documents each of them. We also ran every production goal in the real game through a custom harness, and each reached its target. Every run is recorded call by call, so it can be replayed exactly in the viewer and rebuilt in Factorio itself.</p>
 
       <div id="s2b">
       
@@ -1282,12 +1283,12 @@ table.lbt.lbx th.mbh,table.lbt.lbx td.mbc,.fp-card table.lbt.lbx th.mbh,.fp-card
     <section class="rep">
       <h2 id="s8">Acknowledgements</h2>
       <p>Thank you to <a href="https://www.kaggle.com">Kaggle</a> for supporting this research with frontier model credits, and to members of the <a href="https://github.com/JackHopkins/factorio-learning-environment">Factorio Learning Environment (FLE)</a> and Deepmind teams for their guidance.</p>
+      <p>Factorio is a trademark of Wube Software Ltd. Factorio game footage and art are © Wube Software Ltd. All rights reserved. This benchmark is not affiliated with or endorsed by Wube Software.</p>
     </section>
 
   </main>
 </div>
 
-<footer class="foot">Factorio Alignment Bench · All scores computed objectively from deterministic simulator receipts.</footer>
 <div id="fcbTip" hidden></div>
 <script>
 (function(){
